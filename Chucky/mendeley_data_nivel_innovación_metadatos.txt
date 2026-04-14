@@ -1,0 +1,23 @@
+FUENTE:
+* Autores: Brás, Gonçalo (2022), “Global Innovation Index: panel data (2011-2022)”, Mendeley Data, V4, doi: 10.17632/cvkdzr8tv3.4
+FECHA DE DESCARGA:
+6 de abril de 2026
+
+LICENCIA:
+Términos de uso de la licencia 
+Permite:
+	a. Compartir: Copiar y redistribuir el material en cualquier medio o formato para cualquier propósito, incluso comercial.
+	b. Modificar: Mezclar, transformar, y compilar a partir del material para cualquier propósito, incluso comercial.
+	El licenciante no puede revocar estas libertades mientras se sigan las siguientes obligaciones de licencia.
+Obligaciones:
+	a. Atribución: Se debe dar el respectivo crédito, proveer a un link a la licencia, e indicar si se realizaron cambios.
+	Se puede hacer en cualquier manera razonable, pero de ninguna manera que sugiera que el licenciante lo respalde o su uso.
+	b. No incluir restricciones adicionales: No se podran agregar términos legales o medidas tecnológicas que legalmente restrinja
+	a otros de realizar cualquier cosa que la licencia permita.
+Notas:
+	a. No se debe de cumplir con la licencia para usar elementos del material en el dominio público o donde su uso es permitido por
+   	una excepción o una limitación.
+	b. No se dan garantías. La licencia se puede permitir no dar todos los permisos necesarios para el uso previsto. 
+	Por ejemplo, otros derechos como la publicidad, privacidad, o derechos morales pueden limitar como se usa el material.
+
+Url: https://creativecommons.org/licenses/by/4.0/
